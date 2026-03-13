@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert Tembe | Computer Science Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --accent: #10b981;
+        }
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .hero-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .progress-bar {
+            transition: width 1.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .section-header {
+            position: relative;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 48px;
+            height: 3px;
+            background: linear-gradient(to right, #10b981, #34d399);
+            border-radius: 9999px;
+        }
+
+        .sidebar-link {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .sidebar-link:hover {
+            transform: translateX(8px);
+            color: #10b981;
+        }
+    </style>
+</head>
+<body class="tail-container bg-zinc-950 text-zinc-200">
+    <div class="flex min-h-screen">
+        <!-- LEFT SIDEBAR (matches your CV design) -->
+        <div class="w-80 bg-zinc-900 border-r border-zinc-800 flex flex-col h-screen sticky top-0 overflow-y-auto">
+            <!-- Photo -->
+            <div class="p-8 pt-10">
+                <div class="w-48 h-48 mx-auto rounded-2xl overflow-hidden border-4 border-emerald-500 shadow-2xl shadow-emerald-500/20">
+                    <img src="My Pic.jpeg" 
+                         alt="Albert Tembe" 
+                         class="w-full h-full object-cover">
+                    <!-- Replace the src above with your actual photo URL or local file -->
+                </div>
+            </div>
+
+            <div class="px-8">
+                <h1 class="hero-font text-4xl font-semibold text-white text-center">Albert Tembe</h1>
+                <p class="text-emerald-400 text-center text-lg mt-1">Computer Science Student</p>
+            </div>
+
+            <!-- About Me -->
+            <div class="mt-10 px-8">
+                <h2 class="uppercase text-xs tracking-widest text-zinc-400 mb-3 flex items-center gap-2">
+                    <i class="fas fa-user text-emerald-400"></i> ABOUT ME
+                </h2>
+                <p class="text-zinc-400 text-[15px] leading-relaxed">
+                    I am currently pursuing a Bachelor of Science in Computer Science and Informatics at the University of Johannesburg. 
+                    Since 2025, I have been interning at GritLab Africa, working on real-world software development projects. 
+                    In my spare time, I tutor university students in mathematics through BridgeOne.
+                </p>
+            </div>
+
+            <!-- Personal Info -->
+            <div class="mt-8 px-8">
+                <h2 class="uppercase text-xs tracking-widest text-zinc-400 mb-3 flex items-center gap-2">
+                    <i class="fas fa-id-card text-emerald-400"></i> PERSONAL
+                </h2>
+                <div class="space-y-2 text-sm">
+                    <p><span class="text-zinc-500">Name:</span> Albert Tembe</p>
+                    <p><span class="text-zinc-500">Nationality:</span> South African</p>
+                    <p><span class="text-zinc-500">Date of Birth:</span> 2004</p>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="mt-8 px-8">
+                <h2 class="uppercase text-xs tracking-widest text-zinc-400 mb-3 flex items-center gap-2">
+                    <i class="fas fa-code text-emerald-400"></i> SKILLS
+                </h2>
+                <ul class="text-sm space-y-1 text-zinc-400">
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-xs"></i> Web Development &amp; Design</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-xs"></i> Problem Solving &amp; Critical Thinking</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-xs"></i> Programming &amp; Coding</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-xs"></i> Microsoft Office Suite</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-xs"></i> Fast Learner</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-xs"></i> Communication &amp; Tutoring</li>
+                </ul>
+            </div>
+
+            <!-- Interests -->
+            <div class="mt-8 px-8">
+                <h2 class="uppercase text-xs tracking-widest text-zinc-400 mb-3 flex items-center gap-2">
+                    <i class="fas fa-heart text-emerald-400"></i> INTERESTS
+                </h2>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-zinc-800 text-zinc-300 px-4 py-1 rounded-full text-xs">Coding</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-4 py-1 rounded-full text-xs">Gym Training</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-4 py-1 rounded-full text-xs">Tutoring</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-4 py-1 rounded-full text-xs">Reading</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-4 py-1 rounded-full text-xs">Research</span>
+                </div>
+            </div>
+
+            <!-- GitHub -->
+            <div class="mt-auto px-8 py-8 border-t border-zinc-800">
+                <a href="https://github.com/Tembe-Albert" target="_blank"
+                   class="sidebar-link flex items-center gap-3 text-emerald-400 hover:text-emerald-300">
+                    <i class="fab fa-github text-3xl"></i>
+                    <div>
+                        <div class="text-sm font-medium">Tembe-Albert</div>
+                        <div class="text-xs text-zinc-500">View my GitHub</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Download CV Button -->
+            <div class="px-8 pb-8">
+                <a href="Albert_Tembe_CV.pdf" 
+                   download="Albert_Tembe_CV.pdf"
+                   class="block w-full bg-emerald-500 hover:bg-emerald-600 text-center text-white font-medium py-3.5 rounded-2xl transition-all flex items-center justify-center gap-2">
+                    <i class="fas fa-download"></i>
+                    DOWNLOAD CV (PDF)
+                </a>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="flex-1 overflow-y-auto">
+            <!-- Top Navigation -->
+            <nav class="bg-zinc-900 border-b border-zinc-800 px-10 py-6 flex items-center justify-between sticky top-0 z-50">
+                <div class="flex items-center gap-8 text-sm font-medium">
+                    <a href="#objective" class="hover:text-emerald-400 transition">Objective</a>
+                    <a href="#education" class="hover:text-emerald-400 transition">Education</a>
+                    <a href="#skills" class="hover:text-emerald-400 transition">Skills</a>
+                    <a href="#experience" class="hover:text-emerald-400 transition">Experience</a>
+                    <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+                    <a href="#certificates" class="hover:text-emerald-400 transition">Certificates</a>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="https://github.com/Tembe-Albert" target="_blank"
+                       class="text-zinc-400 hover:text-white transition">
+                        <i class="fab fa-github text-2xl"></i>
+                    </a>
+                    <button onclick="window.location.href='mailto:your.email@example.com'"
+                            class="bg-white text-zinc-900 px-6 py-2.5 rounded-2xl font-medium flex items-center gap-2 hover:bg-emerald-400 hover:text-white transition">
+                        <i class="fas fa-envelope">alberttembe322@gmail.com</i>
+                        Contact Me
+                    </button>
+                </div>
+            </nav>
+
+            <!-- HERO -->
+            <header class="bg-gradient-to-br from-zinc-900 to-zinc-950 px-10 py-16 border-b border-zinc-800">
+                <div class="max-w-4xl">
+                    <div class="inline-flex items-center gap-2 bg-zinc-800 text-emerald-400 text-xs font-medium px-4 py-1.5 rounded-3xl mb-4">
+                        <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                        FINAL YEAR STUDENT • AVAILABLE TO WORK • AVAILABLE FOR INTERNSHIPS
+                    </div>
+                    <h1 class="hero-font text-7xl font-semibold text-white leading-none">
+                        Albert Tembe
+                    </h1>
+                    <p class="text-3xl text-emerald-400 mt-3">Computer Science &amp; Informatics Student</p>
+                    <p class="mt-6 max-w-md text-zinc-400 text-lg">
+                        Passionate about building impactful software and helping others succeed through technology and education.
+                    </p>
+                    <div class="mt-10 flex gap-4">
+                        <a href="#projects" 
+                           class="bg-white text-zinc-900 px-8 py-4 rounded-2xl font-semibold flex items-center gap-2 hover:bg-emerald-400 hover:text-white transition">
+                            See My Work
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="Albert_Tembe_CV.pdf" download
+                           class="border border-zinc-700 hover:border-emerald-400 px-8 py-4 rounded-2xl font-medium transition flex items-center gap-2">
+                            <i class="fas fa-file-pdf"></i>
+                            View Full CV
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <!-- OBJECTIVE -->
+            <section id="objective" class="px-10 py-16 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Career Objective</h2>
+                <div class="bg-zinc-900 rounded-3xl p-8 text-zinc-300 leading-relaxed">
+                    I am a highly motivated Computer Science and Informatics student at the University of Johannesburg with hands-on experience from my ongoing internship at GritLab Africa. 
+                    Through this role, I have developed practical skills in software development, collaborative problem-solving, and real-world project delivery. 
+                    Additionally, I tutor university students in mathematics via BridgeOne, helping them improve their academic performance. 
+                    I am eager to apply and expand my technical abilities in a dynamic, innovative environment that values continuous learning and meaningful impact.
+                </div>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education" class="px-10 py-16 bg-zinc-900 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Education</h2>
+                <div class="space-y-12">
+                    <!-- Matric -->
+                    <div class="flex gap-8">
+                        <div class="w-24 text-right">
+                            <div class="text-emerald-400 font-medium">2022</div>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-zinc-800 text-xs px-3 py-1 rounded-lg">MATRIC</div>
+                                <h3 class="font-semibold text-xl">Zonkizizwe Secondary School</h3>
+                            </div>
+                            <p class="text-emerald-400 mt-1">Distinction in Mathematics • Top 5 Student • 4 Subject Certificates</p>
+                            <p class="text-zinc-400 mt-4 text-sm leading-relaxed">
+                                Achieved a distinction in Mathematics and received four subject certificates, ranking in the top 5 students of the school.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- University -->
+                    <div class="flex gap-8">
+                        <div class="w-24 text-right">
+                            <div class="text-emerald-400 font-medium">2022 — 2026</div>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-zinc-800 text-xs px-3 py-1 rounded-lg">BSc</div>
+                                <h3 class="font-semibold text-xl">University of Johannesburg</h3>
+                            </div>
+                            <p class="text-emerald-400 mt-1">Computer Science and Informatics (Final Year)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TECHNICAL SKILLS -->
+            <section id="skills" class="px-10 py-16 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Technical Skills</h2>
+                <div class="grid grid-cols-2 gap-8">
+                    <!-- Java -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">Java</span>
+                            <span class="text-emerald-400">90%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <!-- Web Dev -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">Web Development</span>
+                            <span class="text-emerald-400">80%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <!-- Visual Basic -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">Visual Basic</span>
+                            <span class="text-emerald-400">90%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <!-- Unity -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">Unity</span>
+                            <span class="text-emerald-400">55%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 55%"></div>
+                        </div>
+                    </div>
+                    <!-- C++ -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">C++</span>
+                            <span class="text-emerald-400">80%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <!-- C# -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">C#</span>
+                            <span class="text-emerald-400">60%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 60%"></div>
+                        </div>
+                    </div>
+                    <!-- Python -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">Python</span>
+                            <span class="text-emerald-400">50%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <!-- JavaScript -->
+                    <div>
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="font-medium">JavaScript</span>
+                            <span class="text-emerald-400">50%</span>
+                        </div>
+                        <div class="h-2 bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="progress-bar h-2 bg-emerald-500 rounded-full" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EXPERIENCE -->
+            <section id="experience" class="px-10 py-16 bg-zinc-900 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Experience</h2>
+                <div class="space-y-10">
+                    <div class="flex gap-6">
+                        <div class="text-right w-28 shrink-0">
+                            <div class="text-emerald-400 font-medium">2025 — Present</div>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <span class="bg-emerald-500/10 text-emerald-400 text-xs px-4 py-1 rounded-3xl">Internship</span>
+                                <h3 class="text-xl font-semibold">Software Development Intern</h3>
+                            </div>
+                            <p class="text-emerald-400">GritLab Africa (JBS Innovation Lab)</p>
+                            <ul class="mt-4 space-y-2 text-zinc-400 text-sm">
+                                <li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> Worked on real-world software projects in a professional environment</li>
+                                <li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> Gained experience in collaborative development and problem-solving</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6">
+                        <div class="text-right w-28 shrink-0">
+                            <div class="text-emerald-400 font-medium">2025 — Present</div>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <span class="bg-emerald-500/10 text-emerald-400 text-xs px-4 py-1 rounded-3xl">Tutor</span>
+                                <h3 class="text-xl font-semibold">Academic Mathematics Tutor</h3>
+                            </div>
+                            <p class="text-emerald-400">BridgeOne</p>
+                            <p class="mt-3 text-zinc-400 text-sm">
+                                Assisting University of Johannesburg students with mathematics and helping them improve their academic performance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJECTS (New section for portfolio) -->
+            <section id="projects" class="px-10 py-16 max-w-4xl">
+                <div class="flex items-end justify-between mb-8">
+                    <h2 class="section-header text-3xl font-semibold text-white">Featured Projects</h2>
+                    <a href="https://github.com/Albert-Tembe" target="_blank" 
+                       class="text-emerald-400 text-sm flex items-center gap-2 hover:underline">
+                        All projects on GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Project 1 -->
+                    <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+                        <div class="h-48 bg-gradient-to-br from-emerald-900 to-zinc-800 flex items-center justify-center">
+                            <i class="fas fa-globe text-7xl text-emerald-400/30 group-hover:text-emerald-400 transition"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg">Personal Portfolio Website</h3>
+                            <p class="text-emerald-400 text-sm mt-1">HTML • Tailwind CSS • JavaScript</p>
+                            <p class="text-zinc-400 text-sm mt-4 line-clamp-3">
+                                Modern responsive portfolio built to showcase my skills, education, and experience — exactly like the one you're viewing now.
+                            </p>
+                            <div class="mt-6 flex gap-2">
+                                <span class="text-[10px] bg-zinc-800 px-3 py-1 rounded-full">Live</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+                        <div class="h-48 bg-gradient-to-br from-blue-900 to-zinc-800 flex items-center justify-center">
+                            <i class="fas fa-gamepad text-7xl text-emerald-400/30 group-hover:text-emerald-400 transition"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg">Unity Game Prototype</h3>
+                            <p class="text-emerald-400 text-sm mt-1">C# • Unity Engine</p>
+                            <p class="text-zinc-400 text-sm mt-4 line-clamp-3">
+                                Built a 2D platformer prototype during my studies to practice game development and physics simulation.
+                            </p>
+                            <div class="mt-6 flex gap-2">
+                                <span class="text-[10px] bg-zinc-800 px-3 py-1 rounded-full">In Progress</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+                        <div class="h-48 bg-gradient-to-br from-purple-900 to-zinc-800 flex items-center justify-center">
+                            <i class="fas fa-chart-line text-7xl text-emerald-400/30 group-hover:text-emerald-400 transition"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg">Python Data Analysis Tool</h3>
+                            <p class="text-emerald-400 text-sm mt-1">Python • Pandas • Matplotlib</p>
+                            <p class="text-zinc-400 text-sm mt-4 line-clamp-3">
+                                Script for analysing academic performance data to help tutoring students identify improvement areas.
+                            </p>
+                            <div class="mt-6 flex gap-2">
+                                <span class="text-[10px] bg-zinc-800 px-3 py-1 rounded-full">GitHub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-center text-xs text-zinc-500 mt-8">
+                    These are example placeholders based on your skills. Replace them with your actual GritLab Africa projects or personal work!
+                </p>
+            </section>
+
+            <!-- CERTIFICATES -->
+            <section id="certificates" class="px-10 py-16 bg-zinc-900 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Certificates</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-zinc-800 p-6 rounded-3xl">
+                        <div class="text-emerald-400 text-xs mb-2">2016</div>
+                        <div class="font-medium">Grade 6 – Mathematics Certificate</div>
+                    </div>
+                    <div class="bg-zinc-800 p-6 rounded-3xl">
+                        <div class="text-emerald-400 text-xs mb-2">2022</div>
+                        <div class="font-medium">Grade 12 – Mathematics, Life Sciences, Physical Sciences &amp; Top 5 Student Certificate</div>
+                    </div>
+                    <div class="bg-zinc-800 p-6 rounded-3xl">
+                        <div class="text-emerald-400 text-xs mb-2">2025</div>
+                        <div class="font-medium">UJenius Certificate</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LANGUAGES -->
+            <section class="px-10 py-16 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Languages</h2>
+                <div class="flex flex-wrap gap-8">
+                    <div class="bg-zinc-900 px-8 py-6 rounded-3xl min-w-[220px]">
+                        <div class="flex justify-between">
+                            <span class="font-medium">Zulu</span>
+                            <span class="text-emerald-400">C2 • Mother Tongue</span>
+                        </div>
+                        <div class="flex gap-1 mt-6">
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-900 px-8 py-6 rounded-3xl min-w-[220px]">
+                        <div class="flex justify-between">
+                            <span class="font-medium">English</span>
+                            <span class="text-emerald-400">C2</span>
+                        </div>
+                        <div class="flex gap-1 mt-6">
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-zinc-700"></i>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-900 px-8 py-6 rounded-3xl min-w-[220px]">
+                        <div class="flex justify-between">
+                            <span class="font-medium">Tsonga</span>
+                            <span class="text-emerald-400">C2</span>
+                        </div>
+                        <div class="flex gap-1 mt-6">
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-zinc-700"></i>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-900 px-8 py-6 rounded-3xl min-w-[220px]">
+                        <div class="flex justify-between">
+                            <span class="font-medium">Xhosa</span>
+                            <span class="text-emerald-400">C2</span>
+                        </div>
+                        <div class="flex gap-1 mt-6">
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-emerald-400"></i>
+                            <i class="fas fa-circle text-zinc-700"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REFERENCE -->
+            <section class="px-10 py-16 bg-zinc-900 max-w-4xl">
+                <h2 class="section-header text-3xl font-semibold text-white mb-8">Reference</h2>
+                <div class="bg-zinc-800 rounded-3xl p-8 max-w-md">
+                    <p class="font-medium">Abejide</p>
+                    <p class="text-emerald-400">Software Developer • GritLab Africa</p>
+                    <div class="mt-6 space-y-1 text-sm">
+                        <p>abejideai@uj.ac.za</p>
+                        <p>+27 11 559 1989</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="bg-black py-12 px-10 text-center text-xs text-zinc-500 border-t border-zinc-800">
+                <p>© 2026 Albert Tembe • Built with passion using HTML + Tailwind CSS</p>
+                <p class="mt-2">Last updated: March 2026</p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script already loaded via CDN
+        // Simple scroll animation for progress bars
+        window.addEventListener('load', () => {
+            const bars = document.querySelectorAll('.progress-bar');
+            bars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 300);
+            });
+        });
+    </script>
+</body>
+</html>
